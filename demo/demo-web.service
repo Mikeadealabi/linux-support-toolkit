@@ -1,0 +1,9 @@
+[Unit]
+Description=Demo web service for the Linux Support Toolkit
+
+[Service]
+DynamicUser=yes
+WorkingDirectory=/tmp
+PrivateTmp=yes
+ExecStart=/usr/bin/python3 -m http.server 8099 --bind 127.0.0.1
+# No Restart= on purpose, so the monitor has something to recover.

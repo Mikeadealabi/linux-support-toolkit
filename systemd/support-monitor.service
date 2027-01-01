@@ -1,0 +1,8 @@
+[Unit]
+Description=Linux Support Toolkit health check
+
+[Service]
+Type=oneshot
+ExecStart=/opt/linux-support-toolkit/bin/monitor-services.sh
+# A warning is not a unit failure. Critical (2) still is.
+SuccessExitStatus=1
